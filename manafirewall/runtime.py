@@ -2,7 +2,7 @@
 Python manafirewall.runtime contains runtime metadata 
 helpers for the manafirewall About dialog.
 
-License: GPLv3+
+License: GPL-3.0-or-later
 
 Author:  Angelo Naselli <anaselli@linux.it>
 

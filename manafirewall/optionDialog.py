@@ -2,7 +2,7 @@
 '''
 manafirewall is a graphical package management tool based on libyui python bindings
 
-License: GPLv3
+License: GPL-3.0-or-later
 
 Author:  Angelo Naselli <anaselli@linux.it>
 

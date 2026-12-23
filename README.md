@@ -101,4 +101,5 @@ Check also into our [TODO](TODO.md) file.
 
 ## LICENSE AND COPYRIGHT
 
-See [license](LICENSE) file.
+manafirewall is licensed under the GNU General Public License, version 3 or
+later. See the [license](LICENSE) file.

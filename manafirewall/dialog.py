@@ -4,7 +4,7 @@
 '''
 Python manafirewall.dialog contains main manafirewall window
 
-License: GPLv2+
+License: GPL-3.0-or-later
 
 Author:  Angelo Naselli <anaselli@linux.it>
 
@@ -102,7 +102,7 @@ class ManaWallDialog(basedialog.BaseDialog):
     _app = MUI.YUI.app()
     _app.application_name = self._application_name
     _app.version = VERSION
-    _app.license = 'GPLv2+'
+    _app.license = 'GPL-3.0-or-later'
     _app.description = _("%s is a graphical configuration tool for firewalld that works using GTK, ncurses and QT") % PROJECT
     _app.logo = 'manafirewall'
 

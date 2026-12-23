@@ -6,7 +6,7 @@ ipsetBaseDialog — popup to add or edit an IP set (permanent mode).
 Fields: name, type, version, short, description, family, timeout,
 hashsize, maxelem.
 
-License: GPLv2+
+License: GPL-3.0-or-later
 Author:  Angelo Naselli <anaselli@linux.it>
 @package manafirewall
 '''

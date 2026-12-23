@@ -4,7 +4,7 @@
 '''
 moduleDialog — dialog to select a conntrack helper for a firewalld service.
 
-License: GPLv2+
+License: GPL-3.0-or-later
 Author:  Angelo Naselli <anaselli@linux.it>
 @package manafirewall
 '''

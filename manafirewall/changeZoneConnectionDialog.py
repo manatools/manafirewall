@@ -3,7 +3,7 @@
 changeZoneConnectionDialog — popup dialog to change the firewall zone of a
 NetworkManager connection.
 
-License: GPLv2+
+License: GPL-3.0-or-later
 
 Author:  Angelo Naselli <anaselli@linux.it>
 

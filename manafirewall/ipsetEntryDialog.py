@@ -3,7 +3,7 @@
 '''
 ipsetEntryDialog — popup to add or edit a single IP set entry.
 
-License: GPLv2+
+License: GPL-3.0-or-later
 Author:  Angelo Naselli <anaselli@linux.it>
 @package manafirewall
 '''
