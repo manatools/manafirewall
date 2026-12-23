@@ -52,6 +52,7 @@ import manafirewall.helpinfo as helpinfo
 import manafirewall.moduleDialog as moduleDialog
 import manafirewall.activeBindingsDialog as activeBindingsDialog
 import manafirewall.ipsetEntryDialog as ipsetEntryDialog
+from manafirewall.runtime import runtime_about_information
 
 logger = logging.getLogger('manafirewall.dialog')
 _ = gettext.gettext
@@ -135,7 +136,7 @@ class ManaWallDialog(basedialog.BaseDialog):
                         "<ul>" \
                         "<li><b>manafirewall:</b> <a href='https://github.com/manatools/manafirewall/issues'>https://github.com/manatools/manafirewall/issues</a></li>" \
                         "<li><b>python-manatools:</b> <a href='https://github.com/manatools/python-manatools/issues'>https://github.com/manatools/python-manatools/issues</a></li>" \
-                        "</ul>"
+                        "</ul>" + runtime_about_information()
 
     # most used text
     self.connected_label = _("Connection to firewalld established.")
