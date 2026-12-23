@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: manafirewall 0.xx\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-07 14:28+0200\n"
+"POT-Creation-Date: 2026-12-23 17:40+0100\n"
 "PO-Revision-Date: 2020-07-21 15:45+0000\n"
 "Last-Translator: psyca, 2026\n"
 "Language-Team: German (https://app.transifex.com/MageiaLinux/teams/9361/"
@@ -39,7 +39,7 @@ msgstr "Aktive Zonenbindungen (Laufzeit)"
 msgid "&Close"
 msgstr "S&chließen"
 
-#: manafirewall/activeBindingsDialog.py:125 manafirewall/dialog.py:3052
+#: manafirewall/activeBindingsDialog.py:125 manafirewall/dialog.py:3053
 msgid "Connections"
 msgstr "Verbindungen"
 
@@ -49,18 +49,19 @@ msgstr "Verbindungen"
 msgid "Zone"
 msgstr "Zone"
 
-#: manafirewall/activeBindingsDialog.py:134 manafirewall/dialog.py:464
-#: manafirewall/dialog.py:2461 manafirewall/dialog.py:3061
+#: manafirewall/activeBindingsDialog.py:134 manafirewall/dialog.py:465
+#: manafirewall/dialog.py:2462 manafirewall/dialog.py:3062
 msgid "Interfaces"
 msgstr "Schnittstellen"
 
-#: manafirewall/activeBindingsDialog.py:140 manafirewall/dialog.py:465
-#: manafirewall/dialog.py:2463 manafirewall/dialog.py:3067
+#: manafirewall/activeBindingsDialog.py:140 manafirewall/dialog.py:466
+#: manafirewall/dialog.py:2464 manafirewall/dialog.py:3068
 msgid "Sources"
 msgstr "Quellen"
 
 #: manafirewall/changeZoneConnectionDialog.py:33
 #: manafirewall/changeZoneConnectionDialog.py:44
+#, python-brace-format
 msgid "Select zone for connection '{}'"
 msgstr "Zone für Verbindung '{}' wählen"
 
@@ -78,15 +79,16 @@ msgstr "Standardzone"
 msgid "&Ok"
 msgstr "&Ok"
 
-#: manafirewall/dialog.py:96
+#: manafirewall/dialog.py:97
 msgid "Manatools - firewalld configurator"
 msgstr "Manatools - firewalld Konfigurator"
 
-#: manafirewall/dialog.py:97
+#: manafirewall/dialog.py:98
+#, python-brace-format
 msgid "{} - ManaTools firewalld configurator"
 msgstr "{} - Manatools firewalld Konfigurator"
 
-#: manafirewall/dialog.py:105
+#: manafirewall/dialog.py:106
 #, python-format
 msgid ""
 "%s is a graphical configuration tool for firewalld that works using GTK, "
@@ -95,39 +97,39 @@ msgstr ""
 "%s ist ein grafisches Konfigurationswerkzeug für firewalld, welches mit GTK, "
 "ncurses und Qt funktioniert"
 
-#: manafirewall/dialog.py:109
+#: manafirewall/dialog.py:110
 msgid "Developers"
 msgstr "Entwickler"
 
-#: manafirewall/dialog.py:114
+#: manafirewall/dialog.py:115
 msgid "Current developers and maintainers"
 msgstr "Aktuelle Entwickler und Betreuer"
 
-#: manafirewall/dialog.py:119
+#: manafirewall/dialog.py:120
 msgid "Translations"
 msgstr "Übersetzungen"
 
-#: manafirewall/dialog.py:123
+#: manafirewall/dialog.py:124
 msgid "Contributors"
 msgstr "Mitwirkende"
 
-#: manafirewall/dialog.py:129
+#: manafirewall/dialog.py:130
 msgid "Project Links"
 msgstr "Projekt-Links"
 
-#: manafirewall/dialog.py:134
+#: manafirewall/dialog.py:135
 msgid "Report Issues or Improvements"
 msgstr "Probleme oder Verbesserungsvorschläge melden"
 
-#: manafirewall/dialog.py:141
+#: manafirewall/dialog.py:142
 msgid "Connection to firewalld established."
 msgstr "Verbindung zu firewalld hergestellt."
 
-#: manafirewall/dialog.py:143
+#: manafirewall/dialog.py:144
 msgid "Trying to connect to firewalld, waiting..."
 msgstr "Verbindungsversuch zur firewalld, warte ..."
 
-#: manafirewall/dialog.py:145
+#: manafirewall/dialog.py:146
 msgid ""
 "Failed to connect to firewalld. Please make sure that the service has been "
 "started correctly and try again."
@@ -135,33 +137,33 @@ msgstr ""
 "Fehler beim Verbinden zu firewalld. Vergewissern Sie sich, dass der Dienst "
 "korrekt gestartet wurde und versuchen Sie es erneut."
 
-#: manafirewall/dialog.py:147
+#: manafirewall/dialog.py:148
 msgid "Changes applied."
 msgstr "Änderungen übernommen."
 
-#: manafirewall/dialog.py:148
+#: manafirewall/dialog.py:149
 #, python-format
 msgid "Used by network connection '%s'"
 msgstr "Wird von der Netzwerkverbindung  '%s' verwendet"
 
-#: manafirewall/dialog.py:149
+#: manafirewall/dialog.py:150
 #, python-format
 msgid "Default zone used by network connection '%s'"
 msgstr "Standardzone, die von der Netzwerkverbindung verwendet wird '%s'"
 
-#: manafirewall/dialog.py:151
+#: manafirewall/dialog.py:152
 msgid "enabled"
 msgstr "aktiviert"
 
-#: manafirewall/dialog.py:152
+#: manafirewall/dialog.py:153
 msgid "disabled"
 msgstr "deaktiviert"
 
-#: manafirewall/dialog.py:196
+#: manafirewall/dialog.py:197
 msgid "Logging directory not found"
 msgstr "Protokollierungsverzeichnis nicht gefunden"
 
-#: manafirewall/dialog.py:198
+#: manafirewall/dialog.py:199
 #, python-format
 msgid ""
 "The configured log directory <b>%s</b> does not exist.<br>Logging is "
@@ -173,59 +175,59 @@ msgstr ""
 "aktualisieren Sie das Protokollverzeichnis in den <i>Optionen &rarr; "
 "Benutzereinstellungen</i>."
 
-#: manafirewall/dialog.py:291
+#: manafirewall/dialog.py:292
 msgid "&File"
 msgstr "&Datei"
 
-#: manafirewall/dialog.py:294 manafirewall/dialog.py:499
+#: manafirewall/dialog.py:295 manafirewall/dialog.py:500
 msgid "&Quit"
 msgstr "&Beenden"
 
-#: manafirewall/dialog.py:299
+#: manafirewall/dialog.py:300
 msgid "&Options"
 msgstr "&Optionen"
 
-#: manafirewall/dialog.py:302
+#: manafirewall/dialog.py:303
 msgid "Runtime To Permanent"
 msgstr "Laufzeit auf permanent"
 
-#: manafirewall/dialog.py:303
+#: manafirewall/dialog.py:304
 msgid "&Reload Firewalld"
 msgstr "&Firewalld erneut laden"
 
-#: manafirewall/dialog.py:305
+#: manafirewall/dialog.py:306
 msgid "Active &Bindings…"
 msgstr "Aktive &Bindungen..."
 
-#: manafirewall/dialog.py:307
+#: manafirewall/dialog.py:308
 msgid "&Settings"
 msgstr "Ein&stellungen"
 
-#: manafirewall/dialog.py:315
+#: manafirewall/dialog.py:316
 msgid "&Help"
 msgstr "&Hilfe"
 
-#: manafirewall/dialog.py:318
+#: manafirewall/dialog.py:319
 msgid "&Manual"
 msgstr "H&andbuch"
 
-#: manafirewall/dialog.py:320 manafirewall/dialog.py:497
+#: manafirewall/dialog.py:321 manafirewall/dialog.py:498
 msgid "&About"
 msgstr "&Über"
 
-#: manafirewall/dialog.py:339 manafirewall/helpinfo.py:25
+#: manafirewall/dialog.py:340 manafirewall/helpinfo.py:25
 msgid "Configuration"
 msgstr "Konfiguration"
 
-#: manafirewall/dialog.py:348
+#: manafirewall/dialog.py:349
 msgid "&Runtime"
 msgstr "&Laufzeit"
 
-#: manafirewall/dialog.py:349
+#: manafirewall/dialog.py:350
 msgid "&Permanent"
 msgstr "&Permanent"
 
-#: manafirewall/dialog.py:350
+#: manafirewall/dialog.py:351
 msgid ""
 "Runtime mode: shows the active firewall configuration. Changes take effect "
 "immediately but are lost on reload or restart."
@@ -233,7 +235,7 @@ msgstr ""
 "Laufzeit Modus: Zeigt die aktive Firewall-Konfiguration. Änderungen werden "
 "sofort angewandt, gehen beim erneuten Laden oder Neustart verloren."
 
-#: manafirewall/dialog.py:351
+#: manafirewall/dialog.py:352
 msgid ""
 "Permanent mode: shows and edits the configuration stored on disk. Changes "
 "take effect after a firewalld reload."
@@ -241,23 +243,24 @@ msgstr ""
 "Permanenter Modus: Zeigt und bearbeitet die, auf dem Laufwerk, gespeicherte "
 "Konfiguration. Änderungen werden beim erneuten Laden von firewalld angewandt."
 
-#: manafirewall/dialog.py:359 manafirewall/helpinfo.py:71
+#: manafirewall/dialog.py:360 manafirewall/helpinfo.py:71
+#: manafirewall/runtime.py:31
 msgid "Runtime"
 msgstr "Laufzeit"
 
-#: manafirewall/dialog.py:360 manafirewall/helpinfo.py:71
+#: manafirewall/dialog.py:361 manafirewall/helpinfo.py:71
 msgid "Permanent"
 msgstr "Permanent"
 
-#: manafirewall/dialog.py:374
+#: manafirewall/dialog.py:375
 msgid "Re&load"
 msgstr "Neu &laden"
 
-#: manafirewall/dialog.py:375
+#: manafirewall/dialog.py:376
 msgid "Runtime→&Permanent"
 msgstr "Laufzeit→&Permanent"
 
-#: manafirewall/dialog.py:376
+#: manafirewall/dialog.py:377
 msgid ""
 "Reload firewalld: re-read the permanent configuration and apply it to the "
 "runtime state."
@@ -265,7 +268,7 @@ msgstr ""
 "firewalld neu laden: Liest die permanente Konfiguration erneut ein und "
 "übernimmt Änderungen in den Laufzeitzustand."
 
-#: manafirewall/dialog.py:377
+#: manafirewall/dialog.py:378
 msgid ""
 "Runtime → Permanent: save the current runtime configuration to the permanent "
 "configuration on disk. Only available in Runtime mode."
@@ -274,171 +277,175 @@ msgstr ""
 "die permanente Konfiguration, auf das Laufwerk. Nur Verfügbar im Laufzeit "
 "Modus."
 
-#: manafirewall/dialog.py:394
+#: manafirewall/dialog.py:395
 msgid "Zones"
 msgstr "Zonen"
 
-#: manafirewall/dialog.py:395 manafirewall/dialog.py:454
+#: manafirewall/dialog.py:396 manafirewall/dialog.py:455
 msgid "Services"
 msgstr "Dienste"
 
-#: manafirewall/dialog.py:396
+#: manafirewall/dialog.py:397
 msgid "IP Sets"
 msgstr "IP Sets"
 
-#: manafirewall/dialog.py:425 manafirewall/dialog.py:560
-#: manafirewall/dialog.py:2067 manafirewall/dialog.py:2286
+#: manafirewall/dialog.py:426 manafirewall/dialog.py:561
+#: manafirewall/dialog.py:2068 manafirewall/dialog.py:2287
 msgid "&Add"
 msgstr "&Hinzufügen"
 
-#: manafirewall/dialog.py:426 manafirewall/dialog.py:561
-#: manafirewall/dialog.py:2068
+#: manafirewall/dialog.py:427 manafirewall/dialog.py:562
+#: manafirewall/dialog.py:2069
 msgid "&Edit"
 msgstr "B&earbeiten"
 
-#: manafirewall/dialog.py:427 manafirewall/dialog.py:562
-#: manafirewall/dialog.py:2069 manafirewall/dialog.py:2287
+#: manafirewall/dialog.py:428 manafirewall/dialog.py:563
+#: manafirewall/dialog.py:2070 manafirewall/dialog.py:2288
 msgid "&Remove"
 msgstr "Entfe&rnen"
 
-#: manafirewall/dialog.py:428
+#: manafirewall/dialog.py:429
 msgid "Load &Defaults"
 msgstr "La&de Voreinstellungen"
 
-#: manafirewall/dialog.py:429
+#: manafirewall/dialog.py:430
 msgid "Add a new item."
 msgstr "Neuen Eintrag hinzufügen."
 
-#: manafirewall/dialog.py:430
+#: manafirewall/dialog.py:431
 msgid "Edit the selected item."
 msgstr "Ausgewählter Eintrag bearbeiten."
 
-#: manafirewall/dialog.py:431
+#: manafirewall/dialog.py:432
 msgid "Remove the selected item."
 msgstr "Ausgewählter Eintrag löschen."
 
-#: manafirewall/dialog.py:432
+#: manafirewall/dialog.py:433
 msgid "Restore the selected item to its built-in default settings."
 msgstr ""
 "Den ausgewählten Eintrag, auf die vordefinierte Einstellung, zurücksetzen."
 
-#: manafirewall/dialog.py:439
+#: manafirewall/dialog.py:440
 msgid "Change &Zone"
 msgstr "Ändere %Zone"
 
-#: manafirewall/dialog.py:453
+#: manafirewall/dialog.py:454
 msgid "Summary"
 msgstr "Zusammenfassung"
 
-#: manafirewall/dialog.py:455 manafirewall/dialog.py:2485
+#: manafirewall/dialog.py:456 manafirewall/dialog.py:2486
 msgid "Ports"
 msgstr "Ports"
 
-#: manafirewall/dialog.py:456 manafirewall/dialog.py:2488
+#: manafirewall/dialog.py:457 manafirewall/dialog.py:2489
 msgid "Protocols"
 msgstr "Protokolle"
 
-#: manafirewall/dialog.py:457
+#: manafirewall/dialog.py:458
 msgid "Source Ports"
 msgstr "Quellports"
 
-#: manafirewall/dialog.py:458
+#: manafirewall/dialog.py:459
 msgid "Masquerade"
 msgstr "Maskieren"
 
-#: manafirewall/dialog.py:459
+#: manafirewall/dialog.py:460
 msgid "Forwarding"
 msgstr "Weiterleitung"
 
-#: manafirewall/dialog.py:460 manafirewall/dialog.py:598
+#: manafirewall/dialog.py:461 manafirewall/dialog.py:599
 msgid "ICMP Filter"
 msgstr "ICMP Filter"
 
-#: manafirewall/dialog.py:461 manafirewall/dialog.py:2491
+#: manafirewall/dialog.py:462 manafirewall/dialog.py:2492
 msgid "Modules"
 msgstr "Module"
 
-#: manafirewall/dialog.py:462
+#: manafirewall/dialog.py:463
 msgid "Destinations"
 msgstr "Ziele"
 
-#: manafirewall/dialog.py:463
+#: manafirewall/dialog.py:464
 msgid "Entries"
 msgstr "Einträge"
 
-#: manafirewall/dialog.py:466
+#: manafirewall/dialog.py:467
 msgid "Rich Rules"
 msgstr "Regeln"
 
-#: manafirewall/dialog.py:487 manafirewall/dialog.py:3454
-#: manafirewall/dialog.py:3465 manafirewall/dialog.py:3483
+#: manafirewall/dialog.py:488 manafirewall/dialog.py:3455
+#: manafirewall/dialog.py:3466 manafirewall/dialog.py:3484
+#, python-brace-format
 msgid "Default Zone: {}"
 msgstr "Standardzone: {}"
 
-#: manafirewall/dialog.py:488 manafirewall/dialog.py:3456
-#: manafirewall/dialog.py:3466 manafirewall/dialog.py:3473
+#: manafirewall/dialog.py:489 manafirewall/dialog.py:3457
+#: manafirewall/dialog.py:3467 manafirewall/dialog.py:3474
+#, python-brace-format
 msgid "  Log Denied: {}"
 msgstr "  Protokollierung verweigert: {}"
 
-#: manafirewall/dialog.py:489 manafirewall/dialog.py:3461
-#: manafirewall/dialog.py:3468 manafirewall/dialog.py:3479
+#: manafirewall/dialog.py:490 manafirewall/dialog.py:3462
+#: manafirewall/dialog.py:3469 manafirewall/dialog.py:3480
+#, python-brace-format
 msgid "  Panic Mode: {}"
 msgstr "  Panik Modus: {}"
 
-#: manafirewall/dialog.py:490 manafirewall/dialog.py:3458
-#: manafirewall/dialog.py:3467
+#: manafirewall/dialog.py:491 manafirewall/dialog.py:3459
+#: manafirewall/dialog.py:3468
+#, python-brace-format
 msgid "  Automatic Helpers: {}"
 msgstr "  Automatische Helfer: {}"
 
-#: manafirewall/dialog.py:563
+#: manafirewall/dialog.py:564
 msgid "Add a new entry."
 msgstr "Neuen Eintrag hinzufügen."
 
-#: manafirewall/dialog.py:564
+#: manafirewall/dialog.py:565
 msgid "Edit the selected entry."
 msgstr "Den ausgewählten Eintrag bearbeiten."
 
-#: manafirewall/dialog.py:565
+#: manafirewall/dialog.py:566
 msgid "Remove the selected entry."
 msgstr "Den ausgewählten Eintrag entfernen"
 
-#: manafirewall/dialog.py:600
+#: manafirewall/dialog.py:601
 msgid "Selected are accepted"
 msgstr "Ausgewählte werden akzeptiert"
 
-#: manafirewall/dialog.py:650
+#: manafirewall/dialog.py:651
 msgid "Masquerade zone"
 msgstr "Maskiere Zone"
 
-#: manafirewall/dialog.py:677 manafirewall/dialog.py:724
-#: manafirewall/dialog.py:819 manafirewall/forwardDialog.py:46
+#: manafirewall/dialog.py:678 manafirewall/dialog.py:725
+#: manafirewall/dialog.py:820 manafirewall/forwardDialog.py:46
 #: manafirewall/portDialog.py:45 manafirewall/protocolDialog.py:30
 #: manafirewall/protocolDialog.py:42
 msgid "Protocol"
 msgstr "Protokoll"
 
-#: manafirewall/dialog.py:723 manafirewall/dialog.py:818
+#: manafirewall/dialog.py:724 manafirewall/dialog.py:819
 msgid "Port"
 msgstr "Port"
 
-#: manafirewall/dialog.py:776 manafirewall/dialog.py:1657
-#: manafirewall/dialog.py:2469
+#: manafirewall/dialog.py:777 manafirewall/dialog.py:1658
+#: manafirewall/dialog.py:2470
 msgid "Service"
 msgstr "Dienst"
 
-#: manafirewall/dialog.py:820
+#: manafirewall/dialog.py:821
 msgid "To Port"
 msgstr "Zu Port"
 
-#: manafirewall/dialog.py:821
+#: manafirewall/dialog.py:822
 msgid "To Address"
 msgstr "Zu Adresse"
 
-#: manafirewall/dialog.py:1201 manafirewall/dialog.py:1215
+#: manafirewall/dialog.py:1202 manafirewall/dialog.py:1216
 msgid "Information needed"
 msgstr "Informationen benötigt"
 
-#: manafirewall/dialog.py:1202 manafirewall/dialog.py:1216
+#: manafirewall/dialog.py:1203 manafirewall/dialog.py:1217
 msgid ""
 "Forwarding to another system is only useful if the interface is masqueraded."
 "<br>Do you want to masquerade this zone?"
@@ -446,15 +453,15 @@ msgstr ""
 "Die Weiterleitung an ein anderes System ist nur dann sinnvoll, wenn die "
 "Schnittstelle maskiert ist.<br>Möchten Sie diese Zone maskieren?"
 
-#: manafirewall/dialog.py:1595
+#: manafirewall/dialog.py:1596
 msgid "default"
 msgstr "Voreinstellung"
 
-#: manafirewall/dialog.py:1699 manafirewall/dialog.py:2497
+#: manafirewall/dialog.py:1700 manafirewall/dialog.py:2498
 msgid "IP Set"
 msgstr "IP Set"
 
-#: manafirewall/dialog.py:2046
+#: manafirewall/dialog.py:2047
 msgid ""
 "IP Set entries. Only entries of IP sets not using the timeout option and "
 "only entries added by firewalld are visible at runtime. Entries added "
@@ -465,27 +472,27 @@ msgstr ""
 "wurden, sind während der Laufzeit sichtbar. Einträge, welche direkt über den "
 "ipset Befehl hinzugefügt wurden, werden hier nicht angezeigt."
 
-#: manafirewall/dialog.py:2059
+#: manafirewall/dialog.py:2060
 msgid "Entry"
 msgstr "Eintrag"
 
-#: manafirewall/dialog.py:2219
+#: manafirewall/dialog.py:2220
 msgid "Interface"
 msgstr "Schnittstelle"
 
-#: manafirewall/dialog.py:2238 manafirewall/forwardDialog.py:38
+#: manafirewall/dialog.py:2239 manafirewall/forwardDialog.py:38
 msgid "Source"
 msgstr "Quelle"
 
-#: manafirewall/dialog.py:2260
+#: manafirewall/dialog.py:2261
 msgid "Rich Rule"
 msgstr "Ausführliche Regel"
 
-#: manafirewall/dialog.py:2281
+#: manafirewall/dialog.py:2282
 msgid "Module"
 msgstr "Modul"
 
-#: manafirewall/dialog.py:2361
+#: manafirewall/dialog.py:2362
 msgid ""
 "Destination address restricts the service to IPv4 or IPv6 only.\n"
 "Leave empty to allow both.  Format: IP or CIDR (e.g. 0.0.0.0/0 or ::/0)."
@@ -494,70 +501,70 @@ msgstr ""
 "Frei lassen um beides zu erlauben. Format: IP oder CIDR (z. B. 0.0.0.0/0 "
 "oder :/0)"
 
-#: manafirewall/dialog.py:2366
+#: manafirewall/dialog.py:2367
 msgid "IPv4 destination"
 msgstr "IPv4 Ziel"
 
-#: manafirewall/dialog.py:2370
+#: manafirewall/dialog.py:2371
 msgid "IPv6 destination"
 msgstr "IPv6 Ziel"
 
-#: manafirewall/dialog.py:2376
+#: manafirewall/dialog.py:2377
 msgid "&Apply"
 msgstr "&Anwenden"
 
-#: manafirewall/dialog.py:2423
+#: manafirewall/dialog.py:2424
 msgid "No item selected."
 msgstr "Keine Auswahl getroffen."
 
-#: manafirewall/dialog.py:2439
+#: manafirewall/dialog.py:2440
 msgid "default zone"
 msgstr "Standardzone"
 
-#: manafirewall/dialog.py:2449
+#: manafirewall/dialog.py:2450
 msgid "Target"
 msgstr "Ziel"
 
-#: manafirewall/dialog.py:2451 manafirewall/dialog.py:2479
-#: manafirewall/dialog.py:2520 manafirewall/serviceBaseDialog.py:43
+#: manafirewall/dialog.py:2452 manafirewall/dialog.py:2480
+#: manafirewall/dialog.py:2521 manafirewall/serviceBaseDialog.py:43
 #: manafirewall/zoneBaseDialog.py:48
 msgid "Version"
 msgstr "Version"
 
-#: manafirewall/dialog.py:2453 manafirewall/dialog.py:2481
-#: manafirewall/dialog.py:2522 manafirewall/serviceBaseDialog.py:45
+#: manafirewall/dialog.py:2454 manafirewall/dialog.py:2482
+#: manafirewall/dialog.py:2523 manafirewall/serviceBaseDialog.py:45
 #: manafirewall/zoneBaseDialog.py:50
 msgid "Short"
 msgstr "Kurz"
 
-#: manafirewall/dialog.py:2455 manafirewall/dialog.py:2483
-#: manafirewall/dialog.py:2524 manafirewall/serviceBaseDialog.py:47
+#: manafirewall/dialog.py:2456 manafirewall/dialog.py:2484
+#: manafirewall/dialog.py:2525 manafirewall/serviceBaseDialog.py:47
 #: manafirewall/zoneBaseDialog.py:52
 msgid "Description"
 msgstr "Beschreibung"
 
-#: manafirewall/dialog.py:2466 manafirewall/dialog.py:2494
-#: manafirewall/dialog.py:2532
+#: manafirewall/dialog.py:2467 manafirewall/dialog.py:2495
+#: manafirewall/dialog.py:2533
 msgid "No details available."
 msgstr "Keine Details verfügbar."
 
-#: manafirewall/dialog.py:2516
+#: manafirewall/dialog.py:2517
 msgid "Type"
 msgstr "Art"
 
-#: manafirewall/dialog.py:2518
+#: manafirewall/dialog.py:2519
 msgid "Family"
 msgstr "Familie"
 
-#: manafirewall/dialog.py:2526
+#: manafirewall/dialog.py:2527
 msgid "Timeout"
 msgstr "Zeitüberschreitung"
 
-#: manafirewall/dialog.py:2528
+#: manafirewall/dialog.py:2529
 msgid "Hash size"
 msgstr "Hash-Größe"
 
-#: manafirewall/dialog.py:2530
+#: manafirewall/dialog.py:2531
 msgid "Max elements"
 msgstr "Maximale Elemente"
 
@@ -1178,6 +1185,10 @@ msgstr "Protokoll ist obligatorisch"
 #: manafirewall/protocolDialog.py:136
 msgid "Wrong protocol entry"
 msgstr "Falscher Protokolleintrag"
+
+#: manafirewall/runtime.py:35
+msgid "User interface backend:"
+msgstr ""
 
 #: manafirewall/serviceBaseDialog.py:32
 msgid "Service Settings"
