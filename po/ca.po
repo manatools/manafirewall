@@ -689,7 +689,7 @@ msgstr ""
 "Una zona és un conjunt de serveis que es poden aplicar a una vinculació. Una "
 "col·lecció de zones està predefinida per a diferents nivells de confiança. "
 "Si seleccioneu la configuració Permanent, també podeu afegir, editar o "
-"eliminar la pròpia zona i definir quins serveis es permetran a la vostra "
+"suprimir la pròpia zona i definir quins serveis es permetran a la vostra "
 "zona."
 
 #: manafirewall/helpinfo.py:38
@@ -1179,7 +1179,7 @@ msgstr "Entrada de protocol incorrecta"
 
 #: manafirewall/runtime.py:35
 msgid "User interface backend:"
-msgstr ""
+msgstr "Aplicació de fons de la interfície d'usuari:"
 
 #: manafirewall/serviceBaseDialog.py:32
 msgid "Service Settings"
