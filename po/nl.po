@@ -1196,7 +1196,7 @@ msgstr "Foute protocolinvoer"
 
 #: manafirewall/runtime.py:35
 msgid "User interface backend:"
-msgstr ""
+msgstr "Backend gebruikersomgeving."
 
 #: manafirewall/serviceBaseDialog.py:32
 msgid "Service Settings"
