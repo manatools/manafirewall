@@ -244,7 +244,7 @@ msgid ""
 "take effect after a firewalld reload."
 msgstr ""
 "Постоянный режим: отображает и позволяет редактировать конфигурацию, "
-"сохраненную на диске. Изменения вступают в силу после перезагрузки firewalld."
+"сохранённую на диске. Изменения вступают в силу после перезагрузки firewalld."
 
 #: manafirewall/dialog.py:360 manafirewall/helpinfo.py:71
 #: manafirewall/runtime.py:31
@@ -386,7 +386,7 @@ msgstr "Дефолтная зона: {}"
 #: manafirewall/dialog.py:3467 manafirewall/dialog.py:3474
 #, python-brace-format
 msgid "  Log Denied: {}"
-msgstr "  Регистрация отклоненных: {}"
+msgstr "  Лог отклонённых: {}"
 
 #: manafirewall/dialog.py:490 manafirewall/dialog.py:3462
 #: manafirewall/dialog.py:3469 manafirewall/dialog.py:3480
@@ -712,7 +712,7 @@ msgid ""
 "Predefined zones are: block - dmz - drop - external - home - internal - "
 "public - trusted - work"
 msgstr ""
-"Предопределенные зоны: block - dmz - drop - external - home - internal - "
+"Предопределённые зоны: block - dmz - drop - external - home - internal - "
 "public - trusted - work"
 
 #: manafirewall/helpinfo.py:40
@@ -734,7 +734,7 @@ msgid ""
 "firewalld reload.</li>"
 msgstr ""
 "<ul><li><b>Службы</b>: при выборе в параметре «Настроить» отображается "
-"список предопределенных служб. В зависимости от зоны некоторые службы уже "
+"список предопределённых служб. В зависимости от зоны некоторые службы уже "
 "выбраны. Если вы установите или снимите флажок для службы, будут применены "
 "соответствующие правила разрешения или запрета этой службы на интерфейсах, "
 "использующих зону. В постоянном режиме конфигурация записывается напрямую, "
@@ -751,7 +751,7 @@ msgid ""
 msgstr ""
 "<li><b>Порты</b>: этот параметр позволяет задать правило с помощью кнопки "
 "«Добавить», указав номер или диапазон портов и протокол из списка (tcp, udp, "
-"sctp и dccp). В списке отображаются уже созданные правила. Диапазон задается "
+"sctp и dccp). В списке отображаются уже созданные правила. Диапазон задаётся "
 "дефисом между двумя числами, например 80-88. В результате эти порты будут "
 "открыты.</li>"
 
@@ -824,8 +824,8 @@ msgid ""
 "application by just ticking a checkbox. A lot of services are already "
 "defined, but you can add your own for an application that is not provided."
 msgstr ""
-"Служба — это набор правил, которые применяются совместно для определенного "
-"приложения. Эта концепция позволяет настроить все необходимое для "
+"Служба — это набор правил, которые применяются совместно для определённого "
+"приложения. Эта концепция позволяет настроить всё необходимое для "
 "приложения, просто установив флажок. Множество служб уже определено, но вы "
 "можете добавить свою для отсутствующего приложения."
 
@@ -1177,7 +1177,7 @@ msgstr "Ошибочная запись протокола"
 
 #: manafirewall/runtime.py:35
 msgid "User interface backend:"
-msgstr ""
+msgstr "Бэкенд пользовательского интерфейса:"
 
 #: manafirewall/serviceBaseDialog.py:32
 msgid "Service Settings"
