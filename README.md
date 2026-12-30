@@ -91,6 +91,22 @@ Example with ncurses:
     * `--locales-dir`  — test localization locally
     * `--images-path`  — local icons and images (set to `$MANAFIREWALL_PROJ_DIR/venv/share/manafirewall/images/`)
 
+## FULL-SCREEN MODE
+
+With a version of python-manatools that includes full-screen support, start
+manafirewall in full-screen mode using either desktop backend:
+
+```sh
+manafirewall --gtk --full-screen
+manafirewall --qt --full-screen
+```
+
+Press F11 to toggle full-screen mode. In ncurses, the terminal controls its
+own window size and full-screen shortcut; the application does not intercept
+F11. The web backend likewise leaves full-screen control to the browser.
+Older installed versions of python-manatools may not recognize `--full-screen`;
+update the library in the environment used to launch manafirewall.
+
 ## CONTRIBUTE
 
 ManaTools and manafirewall developers (as well as some users and contributors) are on Matrix. The Matrix room is [`#manatools:matrix.org`](https://matrix.to/#/!manatools:matrix.org).

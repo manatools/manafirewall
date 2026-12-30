@@ -8,6 +8,7 @@
   exist: a warning dialog is now shown at startup
 - Added runtime information to AboutDialog (python-manatools version and 
   used backend)
+- covered manafirewall fullscreen startup (needs python-manatools >= 0.99.6)
 
 2026-05-31 v. 0.99.2
 --------------------
